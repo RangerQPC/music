@@ -1,0 +1,12 @@
+node_modules/
+out/
+release/
+.npm-cache/
+.electron-cache/
+.eb-cache/
+.DS_Store
+*.log
+test-data/
+test-results/
+
+build/icon.iconset/
